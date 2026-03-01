@@ -1,0 +1,1143 @@
+{
+  "meta": {
+    "inDir": "C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium",
+    "outDir": "C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\playwright",
+    "exts": [
+      "js",
+      "ts"
+    ],
+    "dryRun": false,
+    "toolVersion": "2.0.0",
+    "timestamp": "2026-03-01T14:50:00.089Z"
+  },
+  "summary": {
+    "filesProcessed": 15,
+    "filesWritten": 15,
+    "filesCopied": 0,
+    "warnings": 46,
+    "errors": 0
+  },
+  "files": [
+    {
+      "file": "01-basic-test.js",
+      "changed": true,
+      "warnings": [],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "02-locators.js",
+      "changed": true,
+      "warnings": [
+        "locators: findElements converted to .locator().all() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\02-locators.js — verify async iteration pattern"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 1
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "03-actions.js",
+      "changed": true,
+      "warnings": [
+        "element-actions: getCssValue converted to evaluate() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\03-actions.js"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 1
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "04-waits.js",
+      "changed": true,
+      "warnings": [
+        "waits: stalenessOf() → use locator.waitFor({ state: 'detached' }) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\04-waits.js",
+        "waits: driver.manage().setTimeouts() removed in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\04-waits.js — Playwright has built-in auto-waiting"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 2
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "05-assertions.js",
+      "changed": true,
+      "warnings": [
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\05-assertions.js",
+        "assertions: assert.strictEqual() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\05-assertions.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\05-assertions.js",
+        "assertions: assert.notEqual() — use expect(…).not.toEqual(…) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\05-assertions.js"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 4
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "06-dropdowns.js",
+      "changed": true,
+      "warnings": [],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "07-frames-windows.js",
+      "changed": true,
+      "warnings": [
+        "navigation: setSize converted to setViewportSize in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js",
+        "navigation: window.maximize() → setViewportSize(1920,1080) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js",
+        "windows-frames: alert handling in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — Use page.on('dialog', …) BEFORE the action that triggers the dialog",
+        "windows-frames: alert handling in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — Use page.on('dialog', …) BEFORE the action that triggers the dialog",
+        "windows-frames: switchTo().frame() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — store result and use for locating elements",
+        "windows-frames: switchTo().defaultContent() removed in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — Playwright frame scope is implicit",
+        "windows-frames: Index-based frame switch in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — use page.frameLocator('iframe').nth(n)",
+        "windows-frames: switchTo().parentFrame() removed in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — Playwright frame scope is implicit",
+        "windows-frames: getWindowHandles() → context.pages() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js",
+        "windows-frames: getWindowHandles() → context.pages() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js",
+        "windows-frames: getWindowHandle() → page reference in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js",
+        "driver-cleanup: \"driver\" still referenced 3 time(s) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\07-frames-windows.js — possible unconverted Selenium call"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 2
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 9
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 1
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "08-js-execution.js",
+      "changed": true,
+      "warnings": [
+        "js-execution: executeAsyncScript() → page.evaluate() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\08-js-execution.js — Playwright evaluate() supports async functions natively"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 1
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "09-keyboard-mouse.js",
+      "changed": true,
+      "warnings": [
+        "keyboard: Unhandled Actions step .fill() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\09-keyboard-mouse.js",
+        "mouse-actions: clickAndHold in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\09-keyboard-mouse.js — use page.mouse.move/down pattern manually"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 1
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 1
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "10-cookies.js",
+      "changed": true,
+      "warnings": [
+        "cookies: getCookieNamed wrapped in await context.cookies().find() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\10-cookies.js",
+        "cookies: deleteCookie() → Playwright clears all cookies. Use context.clearCookies() or filter/re-set manually in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\10-cookies.js"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 2
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "mocha\\suite.test.js",
+      "changed": true,
+      "warnings": [
+        "locators: findElements converted to .locator().all() in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js — verify async iteration pattern",
+        "waits: driver.manage().setTimeouts() removed in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js — Playwright has built-in auto-waiting",
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.strictEqual() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js",
+        "driver-cleanup: \"driver\" still referenced 1 time(s) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\mocha\\suite.test.js — possible unconverted Selenium call"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 1
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 1
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 7
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 1
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "pom\\tests\\login.test.js",
+      "changed": true,
+      "warnings": [
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.equal() could not be auto-converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "assertions: assert.include() not converted in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js",
+        "driver-cleanup: \"driver\" still referenced 1 time(s) in C:\\Users\\balajisk\\envestnet\\playwright-migration\\examples\\selenium\\pom\\tests\\login.test.js — possible unconverted Selenium call"
+      ],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 10
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 1
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "pom\\pages\\BasePage.js",
+      "changed": true,
+      "warnings": [],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "pom\\pages\\DashboardPage.js",
+      "changed": true,
+      "warnings": [],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    },
+    {
+      "file": "pom\\pages\\LoginPage.js",
+      "changed": true,
+      "warnings": [],
+      "transforms": [
+        {
+          "transform": "01-test-structure",
+          "warnings": 0
+        },
+        {
+          "transform": "02-page-objects",
+          "warnings": 0
+        },
+        {
+          "transform": "03-locators",
+          "warnings": 0
+        },
+        {
+          "transform": "04-navigation",
+          "warnings": 0
+        },
+        {
+          "transform": "05-element-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "06-keyboard",
+          "warnings": 0
+        },
+        {
+          "transform": "07-mouse-actions",
+          "warnings": 0
+        },
+        {
+          "transform": "08-waits",
+          "warnings": 0
+        },
+        {
+          "transform": "09-assertions",
+          "warnings": 0
+        },
+        {
+          "transform": "10-select",
+          "warnings": 0
+        },
+        {
+          "transform": "11-windows-frames",
+          "warnings": 0
+        },
+        {
+          "transform": "12-screenshots",
+          "warnings": 0
+        },
+        {
+          "transform": "13-cookies",
+          "warnings": 0
+        },
+        {
+          "transform": "14-js-execution",
+          "warnings": 0
+        },
+        {
+          "transform": "15-driver-cleanup",
+          "warnings": 0
+        },
+        {
+          "transform": "16-imports",
+          "warnings": 0
+        }
+      ]
+    }
+  ]
+}

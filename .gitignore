@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# User input/output (project-specific working directories)
+input/
+output/
+
+# Test results
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

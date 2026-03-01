@@ -1,0 +1,73 @@
+============================================================
+PLAYWRIGHT MIGRATION REPORT
+============================================================
+Timestamp    : 2026-03-01T14:50:00.089Z
+Input dir    : C:\Users\balajisk\envestnet\playwright-migration\examples\selenium
+Output dir   : C:\Users\balajisk\envestnet\playwright-migration\examples\playwright
+Extensions   : js, ts
+------------------------------------------------------------
+Files processed : 15
+Files converted : 15
+Files copied    : 0
+Total warnings  : 46
+Errors          : 0
+------------------------------------------------------------
+FILES WITH WARNINGS:
+  02-locators.js (1 warning(s))
+    • locators: findElements converted to .locator().all() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\02-locators.js — verify async iteration pattern
+  03-actions.js (1 warning(s))
+    • element-actions: getCssValue converted to evaluate() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\03-actions.js
+  04-waits.js (2 warning(s))
+    • waits: stalenessOf() → use locator.waitFor({ state: 'detached' }) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\04-waits.js
+    • waits: driver.manage().setTimeouts() removed in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\04-waits.js — Playwright has built-in auto-waiting
+  05-assertions.js (4 warning(s))
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\05-assertions.js
+    • assertions: assert.strictEqual() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\05-assertions.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\05-assertions.js
+    • assertions: assert.notEqual() — use expect(…).not.toEqual(…) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\05-assertions.js
+  07-frames-windows.js (12 warning(s))
+    • navigation: setSize converted to setViewportSize in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js
+    • navigation: window.maximize() → setViewportSize(1920,1080) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js
+    • windows-frames: alert handling in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — Use page.on('dialog', …) BEFORE the action that triggers the dialog
+    • windows-frames: alert handling in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — Use page.on('dialog', …) BEFORE the action that triggers the dialog
+    • windows-frames: switchTo().frame() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — store result and use for locating elements
+    • windows-frames: switchTo().defaultContent() removed in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — Playwright frame scope is implicit
+    • windows-frames: Index-based frame switch in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — use page.frameLocator('iframe').nth(n)
+    • windows-frames: switchTo().parentFrame() removed in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — Playwright frame scope is implicit
+    • windows-frames: getWindowHandles() → context.pages() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js
+    • windows-frames: getWindowHandles() → context.pages() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js
+    • windows-frames: getWindowHandle() → page reference in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js
+    • driver-cleanup: "driver" still referenced 3 time(s) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\07-frames-windows.js — possible unconverted Selenium call
+  08-js-execution.js (1 warning(s))
+    • js-execution: executeAsyncScript() → page.evaluate() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\08-js-execution.js — Playwright evaluate() supports async functions natively
+  09-keyboard-mouse.js (2 warning(s))
+    • keyboard: Unhandled Actions step .fill() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\09-keyboard-mouse.js
+    • mouse-actions: clickAndHold in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\09-keyboard-mouse.js — use page.mouse.move/down pattern manually
+  10-cookies.js (2 warning(s))
+    • cookies: getCookieNamed wrapped in await context.cookies().find() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\10-cookies.js
+    • cookies: deleteCookie() → Playwright clears all cookies. Use context.clearCookies() or filter/re-set manually in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\10-cookies.js
+  mocha\suite.test.js (10 warning(s))
+    • locators: findElements converted to .locator().all() in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js — verify async iteration pattern
+    • waits: driver.manage().setTimeouts() removed in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js — Playwright has built-in auto-waiting
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.strictEqual() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js
+    • driver-cleanup: "driver" still referenced 1 time(s) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\mocha\suite.test.js — possible unconverted Selenium call
+  pom\tests\login.test.js (11 warning(s))
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.equal() could not be auto-converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • assertions: assert.include() not converted in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js
+    • driver-cleanup: "driver" still referenced 1 time(s) in C:\Users\balajisk\envestnet\playwright-migration\examples\selenium\pom\tests\login.test.js — possible unconverted Selenium call
+============================================================
+Full report: C:\Users\balajisk\envestnet\playwright-migration\examples\playwright\playwright-migration-report.json

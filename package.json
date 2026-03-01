@@ -1,0 +1,45 @@
+{
+  "name": "evolve",
+  "version": "2.0.0",
+  "description": "Evolve — Production-ready AST-based converter that migrates Selenium WebDriver (JavaScript) tests to Playwright. Handles all major Selenium patterns including Page Object Model, Mocha/Jasmine suites, and the full WebDriver API surface.",
+  "main": "src/cli.js",
+  "bin": {
+    "evolve": "./src/cli.js"
+  },
+  "scripts": {
+    "convert": "node src/cli.js --in ./input --out ./output",
+    "convert:verbose": "node src/cli.js --in ./input --out ./output --verbose",
+    "dry": "node src/cli.js --in ./input --out ./output --dry",
+    "convert:examples": "node src/cli.js --in ./examples/selenium --out ./examples/playwright",
+    "dry:examples": "node src/cli.js --in ./examples/selenium --out ./examples/playwright --dry"
+  },
+  "keywords": [
+    "selenium",
+    "playwright",
+    "migration",
+    "converter",
+    "webdriver",
+    "testing",
+    "ast",
+    "codemod",
+    "jscodeshift"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.29.0",
+    "globby": "^16.1.0",
+    "jscodeshift": "^17.3.0",
+    "prettier": "^3.8.1",
+    "recast": "^0.23.11",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "playwright": "^1.58.2"
+  }
+}
